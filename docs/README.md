@@ -11,7 +11,7 @@ The project demonstrates enterprise networking concepts, including hierarchical 
 
 *Figure 1: Enterprise multi-branch network topology (Evidence E-01).*
 
-> Replace `docs/topology.png` with your exported Packet Tracer topology screenshot.
+
 
 ## Project Highlights
 
